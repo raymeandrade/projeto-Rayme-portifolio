@@ -1,0 +1,123 @@
+/* CSS - Aulas de Música */
+*{
+    box-sizing: border-box;
+
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+nav {
+  background-color: #222;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #ddb138;
+}
+/*hover: aplicar o estilo a todos os elementos*/
+
+section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+}
+/*border-radius: arredondamento das bordas*/
+
+h1 {
+  color: #222;
+}
+
+h2 {
+  color: #333;
+  border-bottom: 2px solid #f5c842;
+  padding-bottom: 8px;
+}
+
+/* CARDS DAS AULAS */
+.grade-aulas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.grade-modal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background-color: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  width: 280px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: #f5c842;
+  color: #222;
+  padding: 8px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.card a:hover {
+  background-color: #e0b030;
+}
+
+/* RODAPÉ */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  margin-top: 40px;
+}
+
+footer h2 {
+  color: #f5c842;
+  border: none;
+}
+
+footer table {
+  margin: 20px auto;
+  border-spacing: 10px;
+  text-align: left;
+}
+
+footer a {
+  color: #7ec8e3;
+}
+
+footer a:hover {
+  color: white;
+}
+
+footer hr {
+  border-color: #444;
+  margin: 20px 0;
+}
